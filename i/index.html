@@ -77,8 +77,8 @@ a{color:var(--deep)}
 <script>
 (function () {
   // 비공개 테스트 동안만 true: 테스터 그룹 가입·테스트 참여 단계를 보여 준다.
-  // 공개 출시하면 false 로 바꾼다 (그러면 예전처럼 바로 Play 스토어로).
-  var TESTING = true;
+  // 2026-12-07 Play 정식 출시(대한민국)로 false: 바로 Play 스토어로.
+  var TESTING = false;
 
   var pkg = 'com.dandul.dandul';
   var m = /[?&]c=([0-9A-Za-z]{6})(?:&|$)/.exec(location.search);
