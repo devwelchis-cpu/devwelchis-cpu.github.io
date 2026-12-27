@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["V66PVW4Z7Y.com.dandul.dandul"],
+        "components": [
+          { "/": "/i/*", "?": { "c": "?*" } }
+        ]
+      }
+    ]
+  }
+}
